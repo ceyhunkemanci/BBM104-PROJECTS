@@ -1,0 +1,6 @@
+borrow,1001,2003,09/02/2025
+borrow,1001,1001,09/02/2025
+borrow,1002,1001,10/03/2025
+borrow,1003,1001,10/03/2025
+displayUsers
+displayItems
